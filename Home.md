@@ -1,1 +1,1 @@
-Welcome to the nextjs-react-ts-app wiki!
+Next / Typescript アプリケーションで何を作るかつらつら書いていく
